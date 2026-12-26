@@ -1,8 +1,8 @@
 {
-  "currentKw": 1.5,
-  "todayKwh": 47.7,
+  "currentKw": 0,
+  "todayKwh": 48.3,
   "lifetimeKwh": 84522,
-  "co2ReductionKg": 84268,
-  "treesPlanted": 84775,
-  "updatedAt": "2026-12-26T13:27:18.356Z"
+  "co2ReductionKg": 84269,
+  "treesPlanted": 84776,
+  "updatedAt": "2026-12-26T18:17:43.242Z"
 }
